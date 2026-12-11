@@ -4,7 +4,7 @@ Pay with any Solana token (**SOL, USDC, JUP, BONK, RAY, WIF, PYTH**) at physical
 
 ## Live Deployment
 - **Live App:** https://web-dun-chi-vsexmfmdnm.vercel.app
-- **GitHub Repository:** https://github/com/Eduardosavage90/anypay-solana
+- **GitHub Repository:** https://github.com/Eduardosavage90/anypay-solana
 - **Track:** Consumer Apps Track (CoinGecko API Long Tail Hackathon)
 
 ## How CoinGecko API is Used
